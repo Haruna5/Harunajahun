@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html style="background-color:green">
+<head>
+    <meta charset="UTF-8">
+    <title>DATA FORM</title>
+    <style>
+        .logo {
+            color: blue;
+        }
+    </style>
+</head>
+<body style="color:dark">
+    <h2>
+        <span class="logo">FILL THE BELOW DETAILS</span>
+    </h2>
+    <h3 style="color:black">
+        <a href="https://harunajahun.blogspot.com/2025/08/tech-skills-you-can-learn-at-home.html">HOME</a>
+        <a href="http://localhost:8080/about.html">About me</a>
+        <a href="https://www.google.com">SEARCH</a>
+    </h3>
+    <br><br>
+<form action="process.php" method="POST">
+    
+
+    NAME:
+    <input type="text" placeholder="Enter Your First name">
+    <br>
+    <br>
+    MIDDLE NAME:
+    <input type="text" placeholder="Enter middle name">
+    <br>
+    <br>
+    ADDRESS:
+    <input type="text" placeholder="Address">
+    <br>
+    <br>
+    STATE:
+    <select>
+        <option>select</option>
+        <option>OYO</option>
+        <option>Gombe</option>
+        <option>Bauchi</option>
+    </select>
+    <br>
+    <br>
+    EMAIL:
+    <input type="email" id="email" name="email" placeholder="Email address!">
+    <br>
+    <br>
+
+    BIRTH DATE:
+    <input type="date" id="date">
+    <br>
+    <br>
+    Choose image:<input type="file" id="myfile" name="myfile" multiple>
+    <br>
+    <hr>
+
+    GENDER:
+    <br>
+    <input type="radio" id="male" name="gender"> Male
+    <br>
+    <br>
+    <input type="radio" id="female" name="gender"> Female
+    <br>
+    <br>
+
+    ENTER A PASSWORD:
+    <input type="password" id="pin" name="pin" maxlength="4" required>
+    <br>
+    <br>
+    <input type="hidden" id="usrid" name="userid" value="123">
+    </form>
+    <input type="button" onclick="alert('Thank you!')" value="submit">
+
+</body>
+</html>
